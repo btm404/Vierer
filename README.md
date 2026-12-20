@@ -4,7 +4,7 @@ Vier Steine in eine Reihe bringen – gegen die Rechenmaschine oder zu zweit, im
 knallbunten Retro-Look der 70er. Als einzelnes HTML-Dokument, ohne Server,
 ohne Tracking, ohne externe Abhängigkeiten.
 
-**Live:** https://btm404.github.io/Vierer/
+**Live:** https://www.btm404.de/Vierer/
 
 ---
 
@@ -42,11 +42,15 @@ nichts übertragen.
 
 - Die Rechenmaschine durchsucht die möglichen Züge mit Minimax und
   Alpha-Beta-Beschneidung. Vorausschau: Leicht 2 Züge (zusätzlich in rund
-  35 % der Züge ein Zufallszug), Mittel 4 Züge, Schwer 8 Züge. Einen sofortigen
-  Siegzug nimmt sie auf jeder Stufe.
+  35 % der Züge ein Zufallszug – nur unter Spalten, die nicht sofort verlieren:
+  eine offene Dreierreihe blockt sie immer), Mittel 4 Züge, Schwer 8 Züge.
+  Einen sofortigen Siegzug nimmt sie auf jeder Stufe.
 - Bewertung von Stellungen über offene Viererreihen und die Mittelspalte; bei
   gleich guten Zügen entscheidet der Zufall. Die Rechenmaschine spielt stark,
   aber nicht perfekt.
+- Zufall (Zufallszüge auf Leicht, Wahl unter gleich guten Zügen) aus
+  `crypto.getRandomValues` des Browsers, gleichverteilt per
+  Verwerfungsverfahren.
 - Bewusst ohne Zeitmessung, Bestenliste oder Online-Funktion.
 
 ---
@@ -73,5 +77,6 @@ Siehe [OFL.txt](OFL.txt).
 
 ---
 
-© 2026 tangomike. Alle Rechte vorbehalten. Siehe [LICENSE](LICENSE).
-[Übersicht & Datenschutz](https://btm404.github.io/)
+© 2026 tangomike. Alle Rechte vorbehalten – auch an Logo, Favicon, Grafiken, Texten und Gestaltung sowie an den Zeichen „btm404“ und „tangomike“; jede Verwendung, auch auszugsweise oder zum Training von Software, nur mit schriftlicher Genehmigung. Siehe [LICENSE](LICENSE).
+Privates, nicht kommerzielles Angebot. Kontakt, Lob und Tadel: operator@btm404.de
+[Übersicht & Datenschutz](https://www.btm404.de/)
