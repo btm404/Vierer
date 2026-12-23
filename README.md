@@ -13,7 +13,8 @@ ohne Tracking, ohne externe Abhängigkeiten.
 | Bereich | Funktion |
 |---------|----------|
 | **Spiel** | Brett mit 7 Spalten und 6 Reihen; vier eigene Steine waagerecht, senkrecht oder schräg gewinnen |
-| **Gegner** | Rechenmaschine in drei Stufen oder zu zweit an einem Gerät |
+| **Gegner** | Rechenmaschine in drei Stufen oder zu zweit an einem Gerät oder per Link auf zwei Geräten |
+| **Chef kommt!** | Roter Knopf: sofort eine Tabelle statt des Spiels, das Spiel steht still; zurück mit „Zurück“ oder Esc |
 | **Anstoß** | Rot beginnt; gegen die Rechenmaschine wechselt die eigene Farbe mit jeder Partie |
 | **Spielstand** | Toranzeige „Du 0 : 0 Rechenmaschine“ bzw. „Rot 0 : 0 Gelb“, nur solange die Seite offen ist |
 | **Darstellung** | Tag im 70er-Retro-Look, Nacht in Schwarz mit Neonfarben; folgt der Geräteeinstellung, im Zahnrad umschaltbar |
@@ -27,6 +28,8 @@ antippen – der Stein fällt auf den untersten freien Platz. Am Rechner zeigt d
 Überfahren einer Spalte, wo der Stein landen würde. Tastatur: Pfeiltasten
 wählen eine Spalte, Enter oder Leertaste werfen ein, die Ziffern 1 bis 7 werfen
 direkt in die Spalte. „Neue Partie“ startet die nächste Partie.
+
+Mit „Per Link“ läuft eine Partie auf zwei Geräten: Nach dem eigenen Zug auf „Zug schicken“ tippen und den Link weitergeben; wer ihn öffnet, ist dran. Die ganze Partie steht hinter „#“ in der Adresse – dieser Teil wird nicht an einen Server übertragen, bleibt aber im Browserverlauf. 
 
 Jeder Sieg ist ein Tor; ein volles Brett ohne Vierer zählt nicht. Ein Wechsel
 des Gegners setzt den Spielstand auf 0 : 0, ein Wechsel der Stufe startet eine
@@ -51,7 +54,8 @@ nichts übertragen.
 - Zufall (Zufallszüge auf Leicht, Wahl unter gleich guten Zügen) aus
   `crypto.getRandomValues` des Browsers, gleichverteilt per
   Verwerfungsverfahren.
-- Bewusst ohne Zeitmessung, Bestenliste oder Online-Funktion.
+- Bewusst ohne Zeitmessung, Bestenliste oder Online-Funktion; „Per Link“ kommt ohne
+  Verbindung und ohne Server aus.
 
 ---
 
